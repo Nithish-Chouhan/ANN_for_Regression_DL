@@ -1,0 +1,20 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Optional: Remove the '#' below if you DO NOT want to upload saved models or datasets
+# *.pt
+# *.pth
+# *.csv
